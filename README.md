@@ -20,6 +20,8 @@ This plugin connects your agent to the Bottle Your Brand MCP server. Hand it a p
 
 The plugin also includes `custom-stickers` and `custom-labels` skills that tell the agent when and how to use these tools.
 
+Live example: [Print Shop by BYB | ChatGPT Plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ad25e50de2081918cbe02abad5fc560)
+
 ## Install
 
 1. Open **Cursor Settings → Plugins**.
