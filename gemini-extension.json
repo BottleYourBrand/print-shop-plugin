@@ -1,0 +1,11 @@
+{
+  "name": "bottle-your-brand",
+  "version": "1.1.0",
+  "description": "Turn any image into custom die-cut stickers and wine, beer, water bottle, dropper bottle, square and rectangle labels printed by Bottle Your Brand, sized with bleed and previewed on the bottle.",
+  "mcpServers": {
+    "print-shop": {
+      "description": "Bottle Your Brand Print Shop MCP server for custom stickers and labels.",
+      "httpUrl": "https://mcp.bottleyourbrand.com/mcp"
+    }
+  }
+}
