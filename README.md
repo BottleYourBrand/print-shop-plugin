@@ -24,11 +24,25 @@ Live example: [Print Shop by BYB | ChatGPT Plugin](https://chatgpt.com/plugins/p
 
 ## Install
 
+### Cursor
+
 1. Open **Cursor Settings → Plugins**.
 2. Search for **Bottle Your Brand**.
 3. Click **Install**.
 
 Or run `/add-plugin bottle-your-brand` in chat.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/BottleYourBrand/print-shop-plugin
+```
+
+This adds the Print Shop MCP server and the `custom-stickers` and `custom-labels` skills.
+
+### ChatGPT
+
+Open [Print Shop by BYB](https://chatgpt.com/plugins/plugin_asdk_app_6ad25e50de2081918cbe02abad5fc560) in the ChatGPT plugin directory.
 
 No account, API key, or sign-in is needed.
 
